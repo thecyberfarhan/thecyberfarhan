@@ -16,6 +16,7 @@ farhan is not in the sudoers file. This incident will be reported.
 
 #### 🛠 Built
 
+- **[isitatrap](https://thecyberfarhan.github.io/isitatrap/)**: paste a job offer, get a verdict. Flags pay-to-join scams, days-old company domains, and "coding test" repos that run malware when you open them.
 - **[idorproof](https://github.com/thecyberfarhan/idorproof)**: proves BOLA/IDOR with the exact field that leaked, instead of a "maybe vulnerable".
 - **[apicheck](https://github.com/thecyberfarhan/apicheck)**: read-only web and API misconfig checker. Headers, cookies, CORS, exposed files.
 - **[reconkit](https://github.com/thecyberfarhan/reconkit)**: port scan, header probe and subdomain brute force in one report, with a scope guard.
