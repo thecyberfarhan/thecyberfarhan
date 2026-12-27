@@ -17,6 +17,10 @@ farhan is not in the sudoers file. This incident will be reported.
 #### 🛠 Built
 
 - **[isitatrap](https://thecyberfarhan.github.io/isitatrap/)**: paste a job offer, get a verdict. Flags pay-to-join scams, days-old company domains, and "coding test" repos that run malware when you open them.
+- **[authzcheck](https://github.com/thecyberfarhan/authzcheck)**: replays one user's requests as another user or role, and only reports what it can prove leaked.
+- **[surfaceproof](https://github.com/thecyberfarhan/surfaceproof)**: fires real intents at an Android app to prove which exposed parts can be exploited.
+- **[scry](https://github.com/thecyberfarhan/scry)**: phishing awareness lab. Shows what one "Allow" click or login gives away. Localhost and LAN only.
+- **[airkit](https://github.com/thecyberfarhan/airkit)**: checks the Wi-Fi around you for weak security, and shows every aircrack-ng command before it runs.
 - **[idorproof](https://github.com/thecyberfarhan/idorproof)**: proves BOLA/IDOR with the exact field that leaked, instead of a "maybe vulnerable".
 - **[apicheck](https://github.com/thecyberfarhan/apicheck)**: read-only web and API misconfig checker. Headers, cookies, CORS, exposed files.
 - **[reconkit](https://github.com/thecyberfarhan/reconkit)**: port scan, header probe and subdomain brute force in one report, with a scope guard.
