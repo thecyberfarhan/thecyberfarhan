@@ -7,7 +7,7 @@ Web & API penetration tester, CPENT certified. I break web apps and APIs on purp
 ```text
 farhan@arch:~$ cat now.txt
 cybersecurity intern @ Falcon Nova Solutions
-51 CTF writeups and counting
+52 CTF writeups and counting
 learning: deeper API auth and access-control testing
 
 farhan@arch:~$ sudo make coffee
@@ -21,13 +21,13 @@ farhan is not in the sudoers file. This incident will be reported.
 - **[apicheck](https://github.com/thecyberfarhan/apicheck)**: read-only web and API misconfig checker. Headers, cookies, CORS, exposed files.
 - **[reconkit](https://github.com/thecyberfarhan/reconkit)**: port scan, header probe and subdomain brute force in one report, with a scope guard.
 - **[lab-reports](https://github.com/thecyberfarhan/lab-reports)**: client-style pentest reports against intentionally vulnerable apps.
-- **[CTF-Writeups](https://github.com/thecyberfarhan/CTF-Writeups)**: 51 writeups from recon to root, dead ends and fixes included.
+- **[CTF-Writeups](https://github.com/thecyberfarhan/CTF-Writeups)**: 52 writeups from recon to root, dead ends and fixes included.
 
 #### 🐛 Fixed in other people's tools
 
 | Tool | What was broken |
 |---|---|
-| [sherlock](https://github.com/thecyberfarhan/sherlock) | `--output` silently dropped results from `{?}` usernames. Fix is an [open PR](https://github.com/sherlock-project/sherlock/pull/3172) on the 122k-star repo. |
+| [sherlock](https://github.com/thecyberfarhan/sherlock) | `--output` silently dropped results from `{?}` usernames. The fix is now [in Sherlock itself](https://github.com/sherlock-project/sherlock/pull/3331), a 124k-star repo. |
 | [king-phisher](https://github.com/thecyberfarhan/king-phisher) | Wouldn't even import on Python 3.12+. Rebuilt its SMTP server on asyncio. |
 | [Corsy](https://github.com/thecyberfarhan/Corsy) | Parallel scans shared one record, so endpoints reported each other's CORS headers. |
 | [jwt_tool](https://github.com/thecyberfarhan/jwt_tool) | Crashed on first run under Python 3.14 (upstream #142). |
@@ -36,6 +36,6 @@ farhan is not in the sudoers file. This incident will be reported.
 
 #### 🏁 Proof
 
-**CPENT** (EC-Council, 2026) · **1st place, SHINGEKI CTF 2026** (team) · **TryHackMe** top 3%
+**CPENT** (EC-Council, 2026) · **1st place, SHINGEKI CTF 2026** (team) · **TryHackMe** top 2%
 
 <sub>Off the clock: [mlbb-linux](https://github.com/thecyberfarhan/mlbb-linux), Mobile Legends on Linux with keyboard and mouse. Linux users deserve to lose ranked games too.</sub>
